@@ -1,6 +1,6 @@
 name: BiteMenus
-version: 1.3
+version: 1.4
 main: gg.bitesize.menus.BiteMenus
-api-version: 26.3
+api-version: 26.4
 author: bitesize
 website: https://bitesize.gg

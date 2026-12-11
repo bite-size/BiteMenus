@@ -16,10 +16,10 @@
 
 ## 📥 Installation
 
-**Target Version:** Minecraft `26.3`
-**Plugin Version:** v1.3
+**Target Version:** Minecraft `26.4`
+**Plugin Version:** v1.4
 
-1. Download the latest `BiteMenus-1.3.jar` file.
+1. Download the latest `BiteMenus-1.4.jar` file.
 2. Drop the `.jar` into your server's `plugins/` directory.
 3. Restart your server. 
 4. *(Optional but Recommended)* Install **PlaceholderAPI** and **Vault** to unlock dynamic placeholders and button economy costs!
@@ -92,7 +92,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("com.github.bite-size.BiteMenus:bitemenus-api:v1.3")
+    compileOnly("com.github.bite-size.BiteMenus:bitemenus-api:v1.4")
 }
 ```
 
@@ -162,6 +162,9 @@ shop.save()
 ---
 
 ## 📜 Changelog
+
+### v1.4
+- **Changed:** Updated to Minecraft 26.4. BiteMenus now builds against the 26.4 Paper API and declares `api-version: 26.4`, so it needs a 26.4 server. Stay on v1.3 for 26.3.
 
 ### v1.3
 - **Fixed:** Legacy color codes `&a`, `&b`, `&c`, `&e` and `&f` showed Bitesize brand colors instead of green, aqua, red, yellow and white. This affected menu titles, item names and lore in every release since v1.0.
