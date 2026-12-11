@@ -92,7 +92,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("com.github.bite-size.BiteMenus:bitemenus-api:v1.4")
+    compileOnly("com.github.bite-size:BiteMenus:v1.4")
 }
 ```
 
